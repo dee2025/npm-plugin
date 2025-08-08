@@ -1,0 +1,16 @@
+{
+  "name": "@dee_2025/next-layout",
+  "version": "1.0.0",
+  "description": "CLI tool to scaffold advanced layout.js in Next.js App Router projects",
+  "main": "bin/index.js",
+  "bin": {
+    "next-layout": "./bin/index.js"
+  },
+  "author": "Deepak Singh",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.1",
+    "fs-extra": "^11.1.1"
+  }
+}
